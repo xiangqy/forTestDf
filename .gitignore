@@ -1,0 +1,40 @@
+# Visual Studio local state
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.ipch
+
+# Build outputs
+Debug/
+Release/
+debug/
+release/
+build/
+out/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.log
+*.exe
+*.dll
+*.lib
+*.exp
+
+# qmake generated files
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+
+# Local smoke-test build directory
+tools/build_protocol_smoke/
+
+# Generated/reference image artifacts
+figma_qt_tcp_tool.png

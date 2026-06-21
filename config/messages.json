@@ -1,0 +1,24 @@
+﻿{
+  "messages": [
+    {
+      "name": "窄带开始",
+      "content": "Task:1;Sta:2;Type:0205;Act:1;DFreq:433920000;"
+    },
+    {
+      "name": "窄带停止",
+      "content": "Task:1;Sta:2;Type:0205;Act:2;"
+    },
+    {
+      "name": "宽带开始",
+      "content": "Task:1;Sta:2;Type:0204;Act:1;SFreq:400000000;EFreq:470000000;CTime:100;"
+    },
+    {
+      "name": "宽带停止",
+      "content": "Task:1;Sta:2;Type:0204;Act:2;SFreq:400000000;EFreq:470000000;CTime:100;"
+    },
+    {
+      "name": "LM 模式",
+      "content": "Task:1;Sta:2;Type:0203;LmMode:1;LmVal:-150;"
+    }
+  ]
+}
